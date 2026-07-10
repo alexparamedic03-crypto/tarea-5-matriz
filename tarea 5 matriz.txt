@@ -20,7 +20,7 @@ def clasificar_jornada(recurso):
     return nombre, horas, clasificacion
 
 # Programa principal: recorrer matriz y mostrar resultados
-print("📊 Reporte de Horas Semanales\n")
+print(" Reporte de Horas Semanales\n")
 for r in recursos:
     nombre, horas, clasificacion = clasificar_jornada(r)
     print(f"{nombre}: {horas} horas → {clasificacion}")
