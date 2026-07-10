@@ -1,4 +1,4 @@
-# Problema 5: Calcular horas semanales y clasificar jornada
+
 
 # Matriz con 4 recursos y horas trabajadas de lunes a viernes
 # Formato: [Nombre, Lunes, Martes, Miércoles, Jueves, Viernes]
